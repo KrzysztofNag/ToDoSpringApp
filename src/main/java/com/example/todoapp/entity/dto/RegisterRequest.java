@@ -1,0 +1,9 @@
+package com.example.todoapp.entity.dto;
+
+import lombok.Getter;
+
+@Getter
+public class RegisterRequest {
+    private String email;
+    private String password;
+}
